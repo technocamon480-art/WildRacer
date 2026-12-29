@@ -1,0 +1,9 @@
+# Godot
+.godot/
+*.translation
+
+# Build output / tooling
+build/
+.tools/
+*.tpz
+__pycache__/
